@@ -1,0 +1,5 @@
+com\inventory\DuplicateProductException.class
+com\inventory\ProductNotFoundException.class
+com\inventory\Main.class
+com\inventory\ProductDAO.class
+com\inventory\Product.class
